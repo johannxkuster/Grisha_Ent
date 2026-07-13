@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Быстрые ссылки Григория Астафурова: персональные тренировки, онлайн-сопровождение, программы и связь.">
+  <meta name="theme-color" content="#111311">
+  <meta name="color-scheme" content="light">
+  <title>Григорий Астафуров — ссылки</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #111311;
+      --ink-soft: #242724;
+      --paper: #f5f4ef;
+      --white: #ffffff;
+      --accent: #d7ff38;
+      --accent-soft: #ebff9d;
+      --muted: #6b706b;
+      --line: rgba(17, 19, 17, 0.14);
+      --display: "Raleway", Arial, sans-serif;
+      --body: "Roboto", Arial, sans-serif;
+      --content: 720px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      min-width: 320px;
+      min-height: 100%;
+      background: var(--paper);
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      overflow-x: hidden;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    button { font: inherit; }
+    ::selection { color: var(--ink); background: var(--accent); }
+
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: var(--paper);
+    }
+
+    .inner {
+      width: min(100%, var(--content));
+      margin-inline: auto;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 360px;
+      overflow: hidden;
+      padding:
+        max(18px, env(safe-area-inset-top))
+        18px
+        76px;
+      background: var(--ink);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      z-index: -3;
+      inset: 0;
+      background:
+        radial-gradient(circle at 84% 26%, rgba(215, 255, 56, 0.17), transparent 15rem),
+        linear-gradient(155deg, rgba(255, 255, 255, 0.04), transparent 44%);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      z-index: -2;
+      width: 310px;
+      height: 310px;
+      right: -155px;
+      bottom: -108px;
+      border: 1px solid rgba(215, 255, 56, 0.46);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 54px rgba(255, 255, 255, 0.035),
+        0 0 0 105px rgba(215, 255, 56, 0.025);
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .brand__mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--ink);
+      font-family: var(--display);
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: -0.08em;
+      transform: rotate(-8deg);
+    }
+
+    .brand__name {
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: -0.035em;
+    }
+
+    .brand__name small {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--body);
+      font-size: 7px;
+      font-weight: 700;
+      letter-spacing: 0.17em;
+    }
+
+    .topbar__tag {
+      display: inline-flex;
+      min-height: 29px;
+      align-items: center;
+      padding: 0 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.68);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .hero__copy {
+      position: relative;
+      z-index: 1;
+      margin-top: 50px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 15px;
+      color: rgba(255, 255, 255, 0.62);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      max-width: 590px;
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(48px, 14vw, 76px);
+      font-weight: 900;
+      line-height: 0.86;
+      letter-spacing: -0.075em;
+      text-transform: uppercase;
+    }
+
+    .hero__intro {
+      max-width: 480px;
+      margin: 18px 0 0;
+      color: rgba(255, 255, 255, 0.68);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .hero__scroll {
+      position: absolute;
+      right: 18px;
+      bottom: 47px;
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 18px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .router {
+      position: relative;
+      z-index: 2;
+      margin-top: -34px;
+      padding: 14px 0 max(24px, env(safe-area-inset-bottom));
+      border-radius: 28px 28px 0 0;
+      background: var(--white);
+    }
+
+    .router__intro {
+      position: relative;
+      min-height: 116px;
+      margin: 0 14px;
+      overflow: hidden;
+      padding: 18px 18px 20px;
+      border-radius: 22px;
+      background: var(--accent);
+      isolation: isolate;
+    }
+
+    .router__intro::before,
+    .router__intro::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      height: 58px;
+      border-radius: 999px;
+      background: var(--white);
+      transform: rotate(-11deg);
+    }
+
+    .router__intro::before {
+      width: 320px;
+      right: -95px;
+      bottom: -25px;
+      opacity: 0.76;
+    }
+
+    .router__intro::after {
+      width: 230px;
+      right: -60px;
+      bottom: 27px;
+      opacity: 0.28;
+    }
+
+    .router__meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .router__meta span {
+      display: inline-flex;
+      min-height: 25px;
+      align-items: center;
+      padding: 0 9px;
+      border: 1px solid rgba(17, 19, 17, 0.2);
+      border-radius: 999px;
+    }
+
+    .router__intro h2 {
+      max-width: 530px;
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(32px, 9vw, 48px);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.065em;
+      text-transform: uppercase;
+    }
+
+    .links {
+      display: grid;
+      gap: 10px;
+      padding: 12px 14px 0;
+    }
+
+    .link-card {
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr) 44px;
+      gap: 10px;
+      align-items: center;
+      min-height: 82px;
+      padding: 9px 9px 9px 15px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      color: var(--ink);
+      text-decoration: none;
+      outline: none;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 150ms ease, background 150ms ease, color 150ms ease;
+    }
+
+    .link-card:active { transform: scale(0.985); }
+
+    .link-card:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .link-card__index {
+      align-self: start;
+      padding-top: 17px;
+      color: var(--muted);
+      font-family: var(--display);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .link-card__copy {
+      min-width: 0;
+      padding-block: 8px;
+    }
+
+    .link-card__copy strong {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(19px, 5.4vw, 25px);
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+      text-transform: uppercase;
+    }
+
+    .link-card__copy small {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.3;
+    }
+
+    .link-card__arrow {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      background: var(--white);
+      font-size: 17px;
+    }
+
+    .link-card--accent {
+      border-color: transparent;
+      background: var(--accent-soft);
+    }
+
+    .link-card--accent .link-card__arrow {
+      border-color: transparent;
+      background: var(--accent);
+    }
+
+    .link-card--dark {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .link-card--dark .link-card__index,
+    .link-card--dark .link-card__copy small {
+      color: rgba(255, 255, 255, 0.58);
+    }
+
+    .link-card--dark .link-card__arrow {
+      border-color: transparent;
+      background: var(--accent);
+      color: var(--ink);
+    }
+
+    .contact {
+      position: relative;
+      overflow: hidden;
+      margin: 18px 14px 0;
+      padding: 22px 20px;
+      border-radius: 24px;
+      background: var(--paper);
+    }
+
+    .contact::after {
+      content: "GA";
+      position: absolute;
+      right: -12px;
+      bottom: -34px;
+      color: rgba(17, 19, 17, 0.055);
+      font-family: var(--display);
+      font-size: 126px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.1em;
+      transform: rotate(-8deg);
+    }
+
+    .contact__label {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .contact h3 {
+      position: relative;
+      z-index: 1;
+      max-width: 470px;
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(29px, 8vw, 40px);
+      font-weight: 900;
+      line-height: 0.94;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+    }
+
+    .contact p {
+      position: relative;
+      z-index: 1;
+      max-width: 430px;
+      margin: 12px 0 18px;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    .contact__button {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      width: 100%;
+      min-height: 52px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .contact__button span:last-child {
+      display: grid;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--ink);
+    }
+
+    .footer {
+      display: grid;
+      gap: 14px;
+      padding: 26px 18px calc(20px + env(safe-area-inset-bottom));
+      background: var(--white);
+    }
+
+    .footer__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer .brand { color: var(--ink); }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .status::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(215, 255, 56, 0.22);
+    }
+
+    .footer__meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 13px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer__meta a { text-underline-offset: 3px; }
+
+    .toast {
+      position: fixed;
+      z-index: 100;
+      left: 50%;
+      bottom: max(14px, env(safe-area-inset-bottom));
+      width: min(390px, calc(100vw - 24px));
+      padding: 13px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(17, 19, 17, 0.95);
+      color: var(--white);
+      box-shadow: 0 18px 44px rgba(17, 19, 17, 0.24);
+      text-align: center;
+      font-size: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 12px);
+      transition: opacity 180ms ease, transform 180ms ease;
+      backdrop-filter: blur(14px);
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (hover: hover) {
+      .link-card:hover { transform: translateY(-2px); }
+      .link-card:not(.link-card--dark):hover { background: var(--accent-soft); }
+      .contact__button:hover { background: var(--ink-soft); }
+    }
+
+    @media (max-width: 360px) {
+      .topbar__tag { display: none; }
+      .hero { padding-inline: 16px; }
+      .hero__copy { margin-top: 45px; }
+      .router__intro,
+      .links,
+      .contact { margin-left: 10px; margin-right: 10px; }
+      .links { padding-left: 0; padding-right: 0; }
+      .link-card { grid-template-columns: 26px minmax(0, 1fr) 40px; gap: 8px; padding-left: 12px; }
+      .link-card__arrow { width: 38px; height: 38px; }
+      .footer__meta { align-items: flex-start; flex-direction: column; gap: 8px; }
+    }
+
+    @media (max-height: 700px) and (max-width: 600px) {
+      .hero { min-height: 318px; padding-bottom: 66px; }
+      .hero__copy { margin-top: 34px; }
+      .hero__intro { margin-top: 14px; }
+      .router__intro { min-height: 106px; }
+    }
+
+    @media (min-width: 760px) {
+      .hero { padding-inline: 32px; }
+      .router { padding-top: 20px; }
+      .router__intro,
+      .links,
+      .contact { margin-left: 24px; margin-right: 24px; }
+      .links { padding-left: 0; padding-right: 0; }
+      .footer { padding-inline: 32px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="inner">
+        <div class="topbar">
+          <a class="brand" href="#top" aria-label="Григорий Астафуров — начало страницы">
+            <span class="brand__mark">GA</span>
+            <span class="brand__name">ASTAFUROV<small>PERSONAL COACH</small></span>
+          </a>
+          <span class="topbar__tag">Москва · online</span>
+        </div>
+
+        <div class="hero__copy" id="top">
+          <p class="eyebrow">Ссылка из Instagram</p>
+          <h1 id="page-title">Выберите<br>свой формат.</h1>
+          <p class="hero__intro">Тренировки, онлайн-сопровождение и программы Григория Астафурова — всё в одном месте.</p>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#links" aria-label="Перейти к ссылкам">↓</a>
+    </section>
+
+    <section class="router" id="links" aria-labelledby="links-title">
+      <div class="inner">
+        <header class="router__intro">
+          <div class="router__meta">
+            <span>Навигация</span>
+            <span>6 ссылок</span>
+          </div>
+          <h2 id="links-title">С чего начнём?</h2>
+        </header>
+
+        <!-- Перед публикацией замените href="#" на реальные ссылки. -->
+        <nav class="links" aria-label="Основные ссылки">
+          <a class="link-card link-card--accent" href="#" data-placeholder>
+            <span class="link-card__index">01</span>
+            <span class="link-card__copy">
+              <strong>Разобрать задачу</strong>
+              <small>Описать цель и подобрать подходящий формат</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="link-card" href="#" data-placeholder>
+            <span class="link-card__index">02</span>
+            <span class="link-card__copy">
+              <strong>Тренировки 1:1</strong>
+              <small>Персональная работа с тренером очно</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="link-card" href="#" data-placeholder>
+            <span class="link-card__index">03</span>
+            <span class="link-card__copy">
+              <strong>Online-ведение</strong>
+              <small>План, видеоразборы и регулярная обратная связь</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="link-card" href="#" data-placeholder>
+            <span class="link-card__index">04</span>
+            <span class="link-card__copy">
+              <strong>Программы</strong>
+              <small>Самостоятельные планы под конкретную задачу</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="link-card" href="#" data-placeholder>
+            <span class="link-card__index">05</span>
+            <span class="link-card__copy">
+              <strong>Кейсы и отзывы</strong>
+              <small>Результаты клиентов и реальные истории работы</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="link-card link-card--dark" href="#" data-placeholder>
+            <span class="link-card__index">06</span>
+            <span class="link-card__copy">
+              <strong>Написать Григорию</strong>
+              <small>Задать вопрос напрямую в Telegram</small>
+            </span>
+            <span class="link-card__arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <aside class="contact" aria-labelledby="contact-title">
+          <p class="contact__label">Не знаете, что выбрать?</p>
+          <h3 id="contact-title">Начните с короткого знакомства.</h3>
+          <p>Двух предложений о цели достаточно — Григорий подскажет, какой формат логичнее.</p>
+          <a class="contact__button" href="#" data-placeholder>
+            <span>Открыть Telegram</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+
+        <footer class="footer">
+          <div class="footer__top">
+            <a class="brand" href="#top" aria-label="Наверх">
+              <span class="brand__mark">GA</span>
+              <span class="brand__name">ASTAFUROV<small>PERSONAL COACH</small></span>
+            </a>
+            <span class="status">На связи</span>
+          </div>
+
+          <div class="footer__meta">
+            <span>© 2026 · Григорий Астафуров</span>
+            <a href="#top">Наверх ↑</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite">Демо-ссылка: замените href="#" на нужный адрес.</div>
+
+  <script>
+    (() => {
+      const toast = document.querySelector('.toast');
+      let timer;
+
+      document.querySelectorAll('[data-placeholder]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          if (link.getAttribute('href') !== '#') return;
+          event.preventDefault();
+          clearTimeout(timer);
+          toast.classList.add('is-visible');
+          timer = setTimeout(() => toast.classList.remove('is-visible'), 2400);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
